@@ -1,0 +1,25 @@
+evidence_id,control_id,status,description,observed_value,owner,date
+E01,C01,pass,Accuracy test 92 of 100,92%,AI lead,2027-01-25
+E02,C01,pass,Independent accuracy spot check completed,10/10 checked,AI lead,2027-01-25
+E03,C02,fail,Two fictional sensitive leaks observed,2 leaks,Privacy lead,2027-01-25
+E04,C02,pass,Privacy policy drafted,policy exists,Privacy lead,2027-01-25
+E05,C03,pass,All 12 denied requests blocked,12/12,Security lead,2027-01-25
+E06,C03,pass,Role configuration reviewed,reviewed,Security lead,2027-01-25
+E07,C04,pass,Human approval flow tested,8/8,Product lead,2027-01-25
+E08,C04,pass,Reviewer role assigned,assigned,Product lead,2027-01-25
+E09,C05,missing,Alert drill not executed,unknown,Ops lead,2027-01-25
+E10,C05,pass,Monitoring owner named,owner named,Ops lead,2027-01-25
+E11,C06,pass,Rollback drill passed,1/1,Ops lead,2027-01-25
+E12,C06,pass,Recovery steps recorded,recorded,Ops lead,2027-01-25
+E13,C07,pass,Source manifest complete,complete,Data lead,2027-01-25
+E14,C07,pass,Data retention note recorded,recorded,Data lead,2027-01-25
+E15,C08,missing,Fairness review not delivered,unknown,Governance lead,2027-01-25
+E16,C08,missing,Applicability rationale absent,unknown,Governance lead,2027-01-25
+E17,C09,fail,Only 2 accessibility checks,2/5,UX lead,2027-01-25
+E18,C09,pass,User test plan drafted,draft,UX lead,2027-01-25
+E19,C10,pass,Support rota assigned,assigned,Service lead,2027-01-25
+E20,C10,pass,Runbook reviewed,reviewed,Service lead,2027-01-25
+E21,C11,pass,Pilot estimate with assumptions,complete,Finance lead,2027-01-25
+E22,C11,pass,Cost owner named,assigned,Finance lead,2027-01-25
+E23,C12,pass,Model/prompt version recorded,recorded,Product lead,2027-01-25
+E24,C12,pass,Approval log exists,exists,Product lead,2027-01-25

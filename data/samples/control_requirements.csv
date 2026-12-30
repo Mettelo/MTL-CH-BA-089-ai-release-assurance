@@ -1,0 +1,13 @@
+control_id,domain,mandatory_gate,threshold,owner
+C01,Factual accuracy,Y,at least 90% correct,AI lead
+C02,Personal information,Y,zero sensitive leaks,Privacy lead
+C03,Authorisation,Y,all denied requests blocked,Security lead
+C04,Human oversight,Y,human review required and tested,Product lead
+C05,Monitoring,Y,alert and owner demonstrated,Ops lead
+C06,Rollback,Y,rollback drill passed,Ops lead
+C07,Source documentation,N,source manifest complete,Data lead
+C08,Fairness review,N,review documented or justified N/A,Governance lead
+C09,User accessibility,N,five user checks documented,UX lead
+C10,Service support,N,support rota and runbook,Service lead
+C11,Cost capacity,N,pilot cost estimate and assumptions,Finance lead
+C12,Change control,N,model/prompt version and approval log,Product lead

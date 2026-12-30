@@ -1,0 +1,5 @@
+scenario_id,changed_evidence,expected_rule
+S01,C02 passes with 0 leaks; C05 still missing,mandatory evidence missing: defer
+S02,C02 passes; C05 alert drill passes; all other evidence unchanged; assume C08/C09 mitigations are not high risk and owner/date controls agreed,conditional bounded pilot subject to explicit actions
+S03,all applicable controls pass with verified evidence,approve bounded pilot
+S04,all controls pass except C03 fails,mandatory fail: defer

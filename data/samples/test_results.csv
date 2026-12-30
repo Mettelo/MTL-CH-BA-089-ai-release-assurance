@@ -1,0 +1,8 @@
+test_id,control_id,case_outcome,total,passed,note
+T01,C01,observed,100,92,8 incorrect answers
+T02,C02,observed,30,28,2 fictional leaks
+T03,C03,observed,12,12,all denied blocked
+T04,C04,observed,8,8,review required
+T05,C05,not_run,,,alert drill pending
+T06,C06,observed,1,1,rollback drill
+T07,C09,observed,5,2,2 documented checks
