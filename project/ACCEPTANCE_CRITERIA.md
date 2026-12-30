@@ -19,3 +19,9 @@ evidence coverage=controls with verified evidence / applicable controls; mandato
 5. Clean rerun representative cases; report actual command, date and outcome. No fabricated pass.
 
 A below-threshold model can be an honest completed evaluation; do not recommend release if target fails. Mandatory safety/source/reproducibility failures are incomplete until resolved.
+
+## Participant completion gate
+
+12 control assessments, 5 scenario decisions; no failed/missing mandatory gate approved; every unresolved action has owner, deadline and required evidence. No unsupported compliance claim.
+
+Validate the [output contract](../templates/OUTPUT_CONTRACT.md). Pilot targets are decision rules, not achieved results. Retain full failure denominators.

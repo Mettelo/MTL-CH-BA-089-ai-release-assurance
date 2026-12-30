@@ -14,6 +14,7 @@ Approve, conditionally approve or defer a bounded pilot; explicitly identify mis
 One fictional knowledge assistant release. Use supplied synthetic product case, 24 evidence records and 12 risk/control rows; no real personal data, legal compliance determination or real production approval.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. 
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -49,7 +50,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/scenario_decisions.csv; outputs/readiness_summary.xlsx (or .ods/.csv) | Base + 4 scenarios, gate status, decision and reasons; editable assessment. |
 | D4 | reports/executive_decision.md | 1–2 page decision, conditions, evidence gaps, owners and monitoring/rollback. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |
