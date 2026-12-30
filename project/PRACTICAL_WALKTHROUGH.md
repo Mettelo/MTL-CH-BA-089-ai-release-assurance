@@ -5,6 +5,9 @@ This is step-by-step guidance, not completed solution code. One fictional knowle
 ## Phase 0 — make inputs ready
 Read product_case.md and control_requirements.csv. Check C01 against evidence E01/E02; if a required threshold is not met, classify fail even if other controls pass. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: spreadsheet route
+Open control_requirements.csv, evidence_register.csv and test_results.csv in Calc/Excel as separate sheets or import as CSV tables. Verify 12 controls and 24 evidence records. Build a new assessment sheet with control_id, mandatory_gate, threshold, evidence IDs, actual result, disposition and owner. Review C01, C02 and C05 manually first: pass, fail, missing respectively, based on supplied evidence. No formulas should turn missing into pass. Then apply the gate decision rule and four scenario tests. Keep original records unchanged.
+
 ## Phase 1 — Prepare
 
 Read case and control policy; distinguish simulated evidence from assertion. Confirm scope, stakeholders and release decision authority.
